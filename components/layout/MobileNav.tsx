@@ -41,7 +41,7 @@ export function MobileNav() {
           />
 
           {/* Menu Panel */}
-          <div className="fixed right-0 top-0 h-full w-64 bg-background z-50 p-6 shadow-lg animate-in slide-in-from-right">
+          <div className="fixed right-0 top-0 h-full w-64 bg-white dark:bg-gray-900 z-50 p-6 shadow-lg animate-in slide-in-from-right border-l">
             {/* Close Button */}
             <div className="flex justify-end mb-8">
               <Button
