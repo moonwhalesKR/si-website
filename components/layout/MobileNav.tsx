@@ -36,7 +36,7 @@ export function MobileNav() {
         <>
           {/* Backdrop */}
           <div
-            className="fixed inset-0 bg-black/50 z-[60]"
+            className="fixed top-0 left-0 w-screen h-screen bg-black/50 z-[60]"
             onClick={closeMenu}
           />
 
