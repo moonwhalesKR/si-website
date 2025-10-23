@@ -108,7 +108,7 @@ export default function KakaoPage() {
                 채널 추가하기
               </h3>
               <p className="text-muted-foreground">
-                위의 "채널 추가" 버튼을 클릭하여 신선한 자극 카카오톡 채널을 추가하세요.
+                위의 &ldquo;채널 추가&rdquo; 버튼을 클릭하여 신선한 자극 카카오톡 채널을 추가하세요.
               </p>
             </div>
           </div>
@@ -142,7 +142,7 @@ export default function KakaoPage() {
                 채팅하기
               </h3>
               <p className="text-muted-foreground">
-                궁금한 점이 있다면 "채팅하기" 버튼으로 언제든지 문의하세요.
+                궁금한 점이 있다면 &ldquo;채팅하기&rdquo; 버튼으로 언제든지 문의하세요.
               </p>
             </div>
           </div>
