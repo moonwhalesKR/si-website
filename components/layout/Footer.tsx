@@ -69,11 +69,31 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Copyright */}
+        {/* Company Information */}
         <div className="mt-8 pt-8 border-t">
-          <p className="text-sm text-center text-muted-foreground">
-            © {currentYear} SI App. All rights reserved.
-          </p>
+          <div className="space-y-3">
+            {/* Business Info */}
+            <div className="text-xs text-muted-foreground space-y-1">
+              <p>
+                <span className="font-semibold">상호명:</span> 스위트토커
+                <span className="mx-2">|</span>
+                <span className="font-semibold">대표자:</span> 강소은
+              </p>
+              <p>
+                <span className="font-semibold">사업자번호:</span> 102-01-64118
+                <span className="mx-2">|</span>
+                <span className="font-semibold">업태:</span> 정보통신업
+              </p>
+              <p>
+                <span className="font-semibold">주소:</span> 제주특별자치도 제주시 우령서로 5, 902호
+              </p>
+            </div>
+
+            {/* Copyright */}
+            <p className="text-xs text-center text-muted-foreground pt-4">
+              © {currentYear} 스위트토커. All rights reserved.
+            </p>
+          </div>
         </div>
       </div>
     </footer>
