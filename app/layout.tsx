@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { KakaoInit } from "@/components/kakao/KakaoInit";
+import { Header } from "@/components/layout/Header";
+import { Footer } from "@/components/layout/Footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -21,10 +23,20 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
-      <body className="font-sans antialiased">
+      <body className="font-sans antialiased flex flex-col min-h-screen">
         {/* Kakao SDK */}
         <KakaoInit />
-        {children}
+
+        {/* Header */}
+        <Header />
+
+        {/* Main Content */}
+        <main className="flex-1">
+          {children}
+        </main>
+
+        {/* Footer */}
+        <Footer />
       </body>
     </html>
   );

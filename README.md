@@ -30,12 +30,14 @@ npm install
 `.env.local` 파일을 생성하고 다음 변수들을 설정하세요:
 
 ```env
-KAKAO_APP_KEY=your_kakao_app_key
-KAKAO_CHANNEL_ID=your_kakao_channel_id
-APP_STORE_URL=your_app_store_url
-GOOGLE_PLAY_URL=your_google_play_url
+NEXT_PUBLIC_KAKAO_APP_KEY=your_kakao_app_key
+NEXT_PUBLIC_KAKAO_CHANNEL_ID=_your_kakao_channel_id
+NEXT_PUBLIC_APP_STORE_URL=https://apps.apple.com/your-app-url
+NEXT_PUBLIC_GOOGLE_PLAY_URL=https://play.google.com/store/apps/your-app-url
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
 ```
+
+> `.env.example` 파일을 참고하여 작성할 수 있습니다.
 
 ### 3. 개발 서버 실행
 
