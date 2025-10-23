@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import { MessageSquare, Mic, Hash, Users, Lock } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "앱 기능 | SI App",
-  description: "SI App의 다양한 기능을 자세히 알아보세요",
+  title: "앱 기능 | 신선한 자극",
+  description: "신선한 자극의 다양한 기능을 자세히 알아보세요",
   openGraph: {
-    title: "앱 기능 | SI App",
-    description: "SI App의 다양한 기능을 자세히 알아보세요",
+    title: "앱 기능 | 신선한 자극",
+    description: "신선한 자극의 다양한 기능을 자세히 알아보세요",
     type: "website",
     locale: "ko_KR",
   },
@@ -84,7 +84,7 @@ export default function FeaturesPage() {
           앱 기능
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-          SI App이 제공하는 다양한 기능을 자세히 알아보세요
+          신선한 자극이 제공하는 다양한 기능을 자세히 알아보세요
         </p>
       </div>
 
@@ -142,7 +142,7 @@ export default function FeaturesPage() {
             더 많은 기능이 준비 중입니다
           </h2>
           <p className="text-muted-foreground mb-6">
-            SI App은 지속적으로 업데이트되어 더 나은 경험을 제공합니다.
+            신선한 자극은 지속적으로 업데이트되어 더 나은 경험을 제공합니다.
             <br />
             출시 소식을 가장 먼저 받아보세요!
           </p>

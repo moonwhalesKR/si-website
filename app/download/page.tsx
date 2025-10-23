@@ -4,11 +4,11 @@ import { Button } from "@/components/ui/button";
 import { Apple, PlayCircle, Smartphone, Cpu, HardDrive } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "다운로드 | SI App",
-  description: "SI App을 iOS 및 Android에서 다운로드하세요",
+  title: "다운로드 | 신선한 자극",
+  description: "신선한 자극을 iOS 및 Android에서 다운로드하세요",
   openGraph: {
-    title: "다운로드 | SI App",
-    description: "SI App을 iOS 및 Android에서 다운로드하세요",
+    title: "다운로드 | 신선한 자극",
+    description: "신선한 자극을 iOS 및 Android에서 다운로드하세요",
     type: "website",
     locale: "ko_KR",
   },
@@ -23,7 +23,7 @@ export default function DownloadPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "MobileApplication",
-    "name": "SI App",
+    "name": "신선한 자극",
     "description": "익명으로 즐기는 음성 채팅 앱",
     "operatingSystem": "iOS, Android",
     "applicationCategory": "SocialNetworkingApplication",
@@ -46,10 +46,10 @@ export default function DownloadPage() {
         {/* Page Header */}
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            SI App 다운로드
+            신선한 자극 다운로드
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            iOS와 Android에서 SI App을 만나보세요
+            iOS와 Android에서 신선한 자극을 만나보세요
           </p>
         </div>
 

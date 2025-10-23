@@ -13,7 +13,7 @@ export function Header() {
         {/* Logo */}
         <Link href="/" className="flex items-center space-x-2">
           <span className="text-xl font-bold text-primary">
-            SI App
+            신선한 자극
           </span>
         </Link>
 

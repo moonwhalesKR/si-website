@@ -14,11 +14,11 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Company Info */}
           <div>
-            <h3 className="text-lg font-bold text-primary mb-4">SI App</h3>
+            <h3 className="text-lg font-bold text-primary mb-4">신선한 자극</h3>
             <p className="text-sm text-muted-foreground mb-4">
               익명으로 즐기는 음성 채팅 앱
               <br />
-              신선한 자극!
+              새로운 사람들과 자유롭게 소통하세요
             </p>
           </div>
 

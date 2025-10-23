@@ -5,10 +5,10 @@ import { DownloadCTA } from "@/components/home/DownloadCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "SI App - 신선한 자극!",
-  description: "익명으로 즐기는 음성 채팅 앱, SI App에서 새로운 사람들과 자유롭게 소통하세요",
+  title: "신선한 자극 - 익명 음성 채팅 앱",
+  description: "익명으로 즐기는 음성 채팅 앱, 신선한 자극에서 새로운 사람들과 자유롭게 소통하세요",
   openGraph: {
-    title: "SI App - 신선한 자극!",
+    title: "신선한 자극 - 익명 음성 채팅 앱",
     description: "익명으로 즐기는 음성 채팅 앱",
     type: "website",
     locale: "ko_KR",

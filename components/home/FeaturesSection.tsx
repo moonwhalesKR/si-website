@@ -41,7 +41,7 @@ export function FeaturesSection() {
             주요 기능
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            SI App이 제공하는 다양한 기능을 경험해보세요
+            신선한 자극이 제공하는 다양한 기능을 경험해보세요
           </p>
         </div>
 

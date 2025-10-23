@@ -21,7 +21,7 @@ export function DownloadCTA() {
               지금 바로 시작하세요
             </h2>
             <p className="text-lg text-muted-foreground">
-              SI App을 다운로드하고 새로운 사람들과 자유롭게 대화하세요
+              신선한 자극을 다운로드하고 새로운 사람들과 자유롭게 대화하세요
             </p>
           </div>
 

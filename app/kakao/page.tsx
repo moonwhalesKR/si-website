@@ -3,11 +3,11 @@ import { KakaoChannelButton } from "@/components/kakao/KakaoChannelButton";
 import { UserPlus, MessageCircle, Bell, Gift } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "카카오톡 채널 | SI App",
-  description: "SI App 카카오톡 채널에서 최신 소식과 이벤트를 확인하세요",
+  title: "카카오톡 채널 | 신선한 자극",
+  description: "신선한 자극 카카오톡 채널에서 최신 소식과 이벤트를 확인하세요",
   openGraph: {
-    title: "카카오톡 채널 | SI App",
-    description: "SI App 카카오톡 채널에서 최신 소식과 이벤트를 확인하세요",
+    title: "카카오톡 채널 | 신선한 자극",
+    description: "신선한 자극 카카오톡 채널에서 최신 소식과 이벤트를 확인하세요",
     type: "website",
     locale: "ko_KR",
   },
@@ -18,7 +18,7 @@ export default function KakaoPage() {
     {
       icon: Bell,
       title: "출시 소식 알림",
-      description: "SI App의 출시 소식을 가장 먼저 받아보세요",
+      description: "신선한 자극의 출시 소식을 가장 먼저 받아보세요",
     },
     {
       icon: Gift,
@@ -43,7 +43,7 @@ export default function KakaoPage() {
           카카오톡 채널
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-          SI App 카카오톡 채널을 추가하고 다양한 소식을 받아보세요
+          신선한 자극 카카오톡 채널을 추가하고 다양한 소식을 받아보세요
         </p>
       </div>
 
@@ -108,7 +108,7 @@ export default function KakaoPage() {
                 채널 추가하기
               </h3>
               <p className="text-muted-foreground">
-                위의 "채널 추가" 버튼을 클릭하여 SI App 카카오톡 채널을 추가하세요.
+                위의 "채널 추가" 버튼을 클릭하여 신선한 자극 카카오톡 채널을 추가하세요.
               </p>
             </div>
           </div>
@@ -157,7 +157,7 @@ export default function KakaoPage() {
             지금 바로 친구 추가하세요!
           </h3>
           <p className="text-muted-foreground mb-6">
-            SI App의 최신 소식과 특별한 혜택을 놓치지 마세요
+            신선한 자극의 최신 소식과 특별한 혜택을 놓치지 마세요
           </p>
           <KakaoChannelButton
             variant="add"

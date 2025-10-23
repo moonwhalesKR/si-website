@@ -16,16 +16,16 @@ export function HeroSection() {
         <div className="flex flex-col items-center text-center space-y-8">
           {/* Logo Placeholder */}
           <div className="w-32 h-32 bg-primary/20 rounded-3xl flex items-center justify-center">
-            <span className="text-4xl font-bold text-primary">SI</span>
+            <span className="text-4xl font-bold text-primary">자극</span>
           </div>
 
           {/* Title */}
           <div className="space-y-4">
             <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
-              SI App
+              신선한 자극
             </h1>
             <p className="text-2xl md:text-3xl font-semibold text-primary">
-              신선한 자극!
+              익명 음성 채팅 앱
             </p>
           </div>
 

@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import { Target, Users, Zap } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "회사 소개 | SI App",
-  description: "SI App을 만드는 팀과 우리의 비전을 소개합니다",
+  title: "회사 소개 | 신선한 자극",
+  description: "신선한 자극을 만드는 팀과 우리의 비전을 소개합니다",
   openGraph: {
-    title: "회사 소개 | SI App",
-    description: "SI App을 만드는 팀과 우리의 비전을 소개합니다",
+    title: "회사 소개 | 신선한 자극",
+    description: "신선한 자극을 만드는 팀과 우리의 비전을 소개합니다",
     type: "website",
     locale: "ko_KR",
   },
@@ -21,7 +21,7 @@ export default function AboutPage() {
           회사 소개
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-          SI App을 만드는 우리의 이야기
+          신선한 자극을 만드는 우리의 이야기
         </p>
       </div>
 
@@ -30,18 +30,18 @@ export default function AboutPage() {
         <div className="max-w-3xl mx-auto">
           <div className="bg-muted/50 rounded-lg p-8 md:p-12">
             <h2 className="text-2xl md:text-3xl font-bold mb-6">
-              SI App은 무엇인가요?
+              신선한 자극은 무엇인가요?
             </h2>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                SI App은 익명으로 새로운 사람들과 자유롭게 소통할 수 있는 음성 채팅 플랫폼입니다.
+                신선한 자극은 익명으로 새로운 사람들과 자유롭게 소통할 수 있는 음성 채팅 플랫폼입니다.
               </p>
               <p>
                 우리는 사람들이 부담 없이 자신의 생각을 나누고, 다양한 주제로 대화하며,
                 새로운 친구를 만날 수 있는 공간을 만들고자 합니다.
               </p>
               <p>
-                "신선한 자극"이라는 슬로건처럼, 일상에서 새로운 활력을 찾을 수 있도록
+                일상에서 새로운 활력을 찾을 수 있도록
                 다채로운 채널과 기능을 제공합니다.
               </p>
             </div>
