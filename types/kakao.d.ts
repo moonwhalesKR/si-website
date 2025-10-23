@@ -48,5 +48,3 @@ interface KakaoStatic {
     sendDefault: (options: any) => void;
   };
 }
-
-export {};

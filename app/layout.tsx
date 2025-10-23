@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { KakaoInit } from "@/components/kakao/KakaoInit";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -21,6 +22,8 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <body className="font-sans antialiased">
+        {/* Kakao SDK */}
+        <KakaoInit />
         {children}
       </body>
     </html>
